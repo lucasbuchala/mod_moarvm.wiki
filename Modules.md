@@ -16,6 +16,6 @@ Other Apache modules:
 * [[mod_uwsgi]]
 * [[Phusion Passenger]] (mod_passenger)
 
-***
+---
 * [[mod_fcgid]]
 * [[mod_ftp]]
