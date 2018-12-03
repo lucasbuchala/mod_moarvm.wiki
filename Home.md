@@ -1,6 +1,7 @@
-**mod_moarvm** is a project to build an [[Apache]] server module for the [[MoarVM]] virtual machine.
+**[[mod_moarvm]]** is a project to build an [[Apache]] server module for the [[MoarVM]] virtual machine.
 
 Notes:
+* [[Ideas]], [[TODO]]
 * [[Modules]]
 * [[HTTP]]
 * [[CGI]], [[FastCGI]], [[SCGI]]
