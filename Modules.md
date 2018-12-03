@@ -19,6 +19,7 @@ Resources:
 Other Apache modules:
 * [[mod_parrot]]
 * [[mod_perl]]
+* [[mod_perlite]]
 * [[mod_lua]]
 * [[mod_php]]
 * [[mod_ruby]]
