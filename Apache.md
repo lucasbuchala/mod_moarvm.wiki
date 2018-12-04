@@ -15,3 +15,4 @@ Resources:
 * https://en.wikipedia.org/wiki/Apache_HTTP_Server
 * https://wiki.archlinux.org/index.php/Apache_HTTP_Server
 * https://www.tldp.org/HOWTO/Apache-Overview-HOWTO.html
+* https://www.tldp.org/HOWTO/Apache-Compile-HOWTO/
