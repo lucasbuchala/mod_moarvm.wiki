@@ -1,7 +1,12 @@
-**[[mod_moarvm]]** is a project to build an [[Apache]] server module for the [[MoarVM]] virtual machine.
+**[[mod_moarvm]]** doesn't exist yet, but it's intended to be a new [[Apache]] HTTP server module that embeds the [[MoarVM]] virtual machine.
+
+* [[Usage]]
+* [[Installation]]
+* [[Configuration]]
+* [[Development]], [[Ideas]], [[TODO]]
 
 Notes:
-* [[Ideas]], [[TODO]]
+
 * [[Modules]]
 * [[HTTP]]
 * [[CGI]], [[FastCGI]], [[SCGI]]
@@ -9,5 +14,3 @@ Notes:
 * [[PSGI]]/[[Plack]], [[Rack]], [[WSGI]], [[Servlets]]
 * [[P6W]] (P6WAPI, P6SGI)
 * [[Directives]]
-* [[Configuration]]
-* [[Installation]]
