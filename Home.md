@@ -14,3 +14,6 @@ Notes:
 * [[PSGI]]/[[Plack]], [[Rack]], [[WSGI]], [[Servlets]]
 * [[P6W]] (P6WAPI, P6SGI)
 * [[Directives]]
+* [[Frameworks]]
+* [[Templates]]
+* [[URLs]]
