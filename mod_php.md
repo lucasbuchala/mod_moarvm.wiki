@@ -1,8 +1,12 @@
 [[PHP]]
 
-https://github.com/php/php-src/tree/php-7.2.13/sapi/apache2handler
+* https://github.com/php/php-src/tree/php-7.2.13/sapi/apache2handler
+* https://wiki.apache.org/httpd/php
 
-mod_php7.c:
+---
+
+### mod_php7.c:
+
 ```c
 AP_MODULE_DECLARE_DATA module php7_module = {
     STANDARD20_MODULE_STUFF,
