@@ -26,6 +26,7 @@ Current version: **2.4.37**
 * https://httpd.apache.org/
 * https://httpd.apache.org/docs/2.4/
 * https://wiki.apache.org/httpd/
+* https://wiki.apache.org/httpd/FAQ ([[FAQ]])
 * https://ci.apache.org/projects/httpd/trunk/doxygen/
 * https://github.com/apache/httpd (Mirror)
 * https://en.wikipedia.org/wiki/Apache_HTTP_Server
