@@ -6,6 +6,7 @@ Current version: **2.4.37**
 * [[Modules]]
 * [[Connections]]
 * [[Threads]]
+* [[Logs]]
 * [[Actions]]
 * [[Server]]
 * [[Signature]]
