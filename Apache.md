@@ -4,6 +4,10 @@ Current version: **2.4.37**
 
 * [[Apache headers]]
 * [[Modules]]
+* [[Connections]]
+* [[Threads]]
+* [[Server]]
+* [[Signature]]
 * [[Handlers]]
 * [[Directives]]
 * [[Installation]]
