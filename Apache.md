@@ -12,10 +12,14 @@ Current version: **2.4.37**
 * [[Hooks]]
 * [[Requests]]
 * [[SSI]]
+* [[APR]]
+* [[Apache source tree]]
+* [[Apache source code]]
 
-Resources:
-* http://httpd.apache.org/
-* http://httpd.apache.org/docs/current/
+### Resources
+
+* https://httpd.apache.org/
+* https://httpd.apache.org/docs/2.4/
 * https://wiki.apache.org/httpd/
 * https://ci.apache.org/projects/httpd/trunk/doxygen/
 * https://github.com/apache/httpd (Mirror)
@@ -23,7 +27,3 @@ Resources:
 * https://wiki.archlinux.org/index.php/Apache_HTTP_Server
 * https://www.tldp.org/HOWTO/Apache-Overview-HOWTO.html
 * https://www.tldp.org/HOWTO/Apache-Compile-HOWTO/
-
-## Apache source tree/source code
-
-...
