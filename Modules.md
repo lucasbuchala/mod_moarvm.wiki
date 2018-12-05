@@ -30,5 +30,6 @@ Other Apache modules:
 * [[Phusion Passenger]] (mod_passenger)
 
 ---
-* [[mod_fcgid]]
-* [[mod_ftp]]
+* [[Core modules]]
+* [[mod_fcgid]] (2.3.9)
+* [[mod_ftp]] (0.9.6-beta)
